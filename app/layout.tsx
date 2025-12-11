@@ -9,7 +9,9 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] })
 export const metadata: Metadata = {
   title: "FinTrackr - Smart Personal Finance Tracker",
   description: "Visualize, manage, and control your money with FinTrackr",
-  generator: "v0.app",
+  icons: {
+  icon: "/favicon.ico",
+},
 }
 
 export default function RootLayout({
